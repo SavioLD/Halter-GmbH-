@@ -7,13 +7,13 @@
    Technikfotos aus ../../bilder/ (ohne Firmenaufdrucke ausgewählt).
 
    Design wie die übrigen Fachkräfte-Kompass-Creatives:
-     - Nachtblau #0F1B2D, Blau #2B59C3, Hellblau #7FA2F0, Grün #5BD69A
+     - Nachtblau #0F1B2D, Blau #2B59C3, Hellblau #7FA2F0
      - Plus Jakarta Sans, Headline 800
      - Original-Logo (logo-fachkraefte-kompass.svg, einfarbig)
-     - Bahn-Kreise, „Neuer Treffer“ mit grünem Punkt, weiße Info-Karte,
+     - Bahn-Kreise, „Neuer Treffer“ mit Punkt, weiße Info-Karte,
        Haken-Fakten
    Hochformat: Foto randlos über die volle Breite, Text als schwebende
-   Karte darüber, runder Störer „4-Tage-Woche“ auf jedem Motiv.
+   Karte darüber, runder Störer „4-Tage-Woche“ (Nachtblau, Hellblau-Ring) auf jedem Motiv.
 
      node werbemittel/fachkraefte-kompass/build.mjs           alles rendern
      node werbemittel/fachkraefte-kompass/build.mjs --check   + Safe-Zone-Vorschau
@@ -38,7 +38,7 @@ const CHECK_DIR = join(HERE, '.check');
 const FK = {
   nacht: '#0F1B2D', nacht2: '#18273F', blau: '#2B59C3', blauDunkel: '#23488F',
   hellblau: '#7FA2F0', hellblauTxt: '#A9C0F6', blauHell: '#C9D8FA',
-  text2: '#4A5568', gruen: '#5BD69A', weiss: '#FFFFFF'
+  text2: '#4A5568', weiss: '#FFFFFF'
 };
 const FONT = `@font-face{font-family:'Plus Jakarta Sans';font-weight:400 800;font-display:block;src:url(data:font/woff2;base64,${readFileSync(join(HERE, 'fonts', 'plus-jakarta-sans-var.woff2')).toString('base64')}) format('woff2')}`;
 const LOGO_SVG = readFileSync(join(HERE, 'logo-fachkraefte-kompass.svg'), 'utf8').replace(/<!--.*?-->\s*/s, '').replace('<svg ', '<svg class="logo" ');
@@ -74,7 +74,7 @@ const JOB = 'Anlagenmechaniker SHK <span class="mwd">(m/w/d)</span>';
 const MOTIVE = [
   {
     datei: '01-4-tage-woche', theme: 'nacht',
-    foto: 'Heizungswartung_slider.jpg', pos: { '4x5': '92% 30%', '9x16': '91% 30%' },
+    foto: 'Heizungswartung_slider.jpg', pos: { '4x5': '92% 30%', '9x16': '91% 30%', quer: '78% 40%' },
     karte: { icon: 'uhr', titel: 'Sehr flexible Arbeitszeiten', text: 'Work-Life-Balance, wie du willst' },
     head: '4 Tage arbeiten.<br><span class="hl">3 Tage frei.</span>',
     sub: 'Jede Woche ein langes Wochenende – bei einem Familienbetrieb in Neckarsulm.',
@@ -82,7 +82,7 @@ const MOTIVE = [
   },
   {
     datei: '02-geld-kommt-immer', theme: 'blau',
-    foto: 'Halter_GmbH_WP1.jpg', pos: { '4x5': '50% 45%', '9x16': '55% 50%' },
+    foto: 'Halter_GmbH_WP1.jpg', pos: { '4x5': '50% 45%', '9x16': '55% 50%', quer: '55% 50%' },
     karte: { icon: 'schild', titel: 'Lohn immer sicher', text: 'in Höhen und Tiefen' },
     head: 'Dein Lohn kommt.<br><span class="hl">Immer.</span>',
     sub: 'Volle Auftragsbücher oder ruhige Wochen – auf dein Geld ist Verlass.',
@@ -90,7 +90,7 @@ const MOTIVE = [
   },
   {
     datei: '03-bis-zur-rente', theme: 'nacht',
-    foto: 'Thermische_Solaranlage_Halter_GmbH.jpg', pos: { '4x5': '50% 50%', '9x16': '40% 50%' },
+    foto: 'Thermische_Solaranlage_Halter_GmbH.jpg', pos: { '4x5': '50% 50%', '9x16': '40% 50%', quer: '45% 50%' },
     karte: { icon: 'haus', titel: 'Familienbetrieb seit 1930', text: 'Hier wird langfristig gedacht' },
     head: 'Ein Job, in dem du<br><span class="hl">bis zur Rente bleibst.</span>',
     sub: 'Wer passt, bleibt – mit 4-Tage-Woche und einem Lohn, der immer kommt.',
@@ -98,7 +98,7 @@ const MOTIVE = [
   },
   {
     datei: '04-arbeitszeiten-wie-du-willst', theme: 'blau',
-    foto: 'Badgestaltung_Neubau_EFH_Heilbronn_01.jpg', pos: { '4x5': '50% 50%', '9x16': '58% 50%' },
+    foto: 'Badgestaltung_Neubau_EFH_Heilbronn_01.jpg', pos: { '4x5': '50% 50%', '9x16': '58% 50%', quer: '55% 50%' },
     karte: { icon: 'sonne', titel: '6 Wochen Urlaub', text: 'plus Urlaubs- &amp; Weihnachtsgeld' },
     head: 'Arbeitszeiten,<br><span class="hl">wie du willst.</span>',
     sub: 'Sehr flexible Arbeitszeiten plus 4-Tage-Woche – Work-Life-Balance, die wirklich ankommt.',
@@ -106,7 +106,7 @@ const MOTIVE = [
   },
   {
     datei: '05-fair-und-familiaer', theme: 'nacht', hell: 1.08,
-    foto: 'Verlegung_von_Lueftungsleitungen.jpg', pos: { '4x5': '8% 50%', '9x16': '14% 50%' },
+    foto: 'Verlegung_von_Lueftungsleitungen.jpg', pos: { '4x5': '8% 50%', '9x16': '14% 50%', quer: '4% 50%' },
     karte: { icon: 'team', titel: 'Echter Arbeitsgeist', text: 'Ein Team wie eine Familie' },
     head: 'Fair verteilt.<br><span class="hl">Familiär.</span>',
     sub: 'Die Arbeit wird fair aufgeteilt, der Zusammenhalt stimmt – seit 1930.',
@@ -114,7 +114,7 @@ const MOTIVE = [
   },
   {
     datei: '06-alle-benefits', theme: 'blau',
-    foto: 'Halter_GmbH_WP3.jpg', pos: { '4x5': '50% 45%', '9x16': '45% 50%' },
+    foto: 'Halter_GmbH_WP3.jpg', pos: { '4x5': '50% 45%', '9x16': '45% 50%', quer: '50% 50%' },
     karte: { icon: 'auto', titel: 'Firmenwagen &amp; Handy', text: 'für deine Einsätze beim Kunden' },
     head: '<span class="hl">Das bekommst du:</span>',
     liste: ['4-Tage-Woche', 'Flexible Arbeitszeiten', 'Lohn immer sicher', 'Job bis zur Rente', 'Fair &amp; familiär', '6 Wochen Urlaub']
@@ -128,7 +128,9 @@ const MOTIVE = [
    darunter nur Unterzeile, Fakten und CTA. */
 const FORMATE = {
   '4x5':  { w:1080, h:1350, suffix:'4x5_1080x1350',  rand:36, oben:40,  unten:36,  logoH:34, headPx:82, jobPx:46, subPx:28, faktPx:24, ctaPx:29, listePx:26, pad:44, karteTitel:23, stoerer:236, mitSub:false, fotoMinTop:560 },
-  '9x16': { w:1080, h:1920, suffix:'9x16_1080x1920', rand:36, oben:272, unten:330, logoH:38, headPx:84, jobPx:48, subPx:30, faktPx:26, ctaPx:31, listePx:28, pad:48, karteTitel:25, stoerer:256, mitSub:true,  fotoMinTop:820, reels:1250 }
+  '9x16': { w:1080, h:1920, suffix:'9x16_1080x1920', rand:36, oben:272, unten:330, logoH:38, headPx:84, jobPx:48, subPx:30, faktPx:26, ctaPx:31, listePx:28, pad:48, karteTitel:25, stoerer:256, mitSub:true,  fotoMinTop:820, reels:1250 },
+  /* Querformat 1,91 : 1 für Facebook- und Instagram-Feed: Text links, Foto randlos rechts */
+  'quer': { w:1920, h:1005, suffix:'quer_1920x1005', quer:true, fotoBreite:1000, padX:80, padY:64, rand:80, oben:64, unten:64, logoH:40, headPx:100, jobPx:48, subPx:28, faktPx:24, ctaPx:29, listePx:26, pad:50, karteTitel:24, stoerer:250, mitSub:true }
 };
 
 /* ---------- Template ---------- */
@@ -172,11 +174,11 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:${FK.weiss};background:${T
 .k-text span{font-size:${Math.round(f.karteTitel*.76)}px;color:${FK.text2};font-weight:500}
 
 .stoerer{position:absolute;z-index:5;right:${f.rand - 10}px;top:0;width:${S}px;height:${S}px;border-radius:50%;
-  background:${FK.gruen};color:${FK.nacht};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-  transform:rotate(-9deg);box-shadow:0 0 0 9px rgba(91,214,154,.3),0 28px 56px -20px rgba(0,0,0,.6)}
+  background:${FK.nacht};color:#fff;border:${Math.round(S*.018)}px solid ${FK.hellblau};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
+  box-shadow:0 0 0 ${Math.round(S*.04)}px rgba(127,162,240,.3),0 30px 60px -22px rgba(0,0,0,.65)}
 .stoerer b{font-weight:800;font-size:${Math.round(S*.19)}px;line-height:.98;letter-spacing:-.04em}
-.stoerer small{margin-top:${Math.round(S*.04)}px;font-weight:800;font-size:${Math.round(S*.092)}px;letter-spacing:.02em;
-  background:${FK.nacht};color:${FK.gruen};padding:${Math.round(S*.022)}px ${Math.round(S*.06)}px;border-radius:999px}
+.stoerer small{margin-top:${Math.round(S*.05)}px;font-weight:800;font-size:${Math.round(S*.088)}px;letter-spacing:.02em;
+  background:${FK.hellblau};color:${FK.nacht};padding:${Math.round(S*.024)}px ${Math.round(S*.065)}px;border-radius:999px}
 
 /* Text-Karte */
 .panel{position:absolute;z-index:3;left:${f.rand}px;right:${f.rand}px;bottom:${f.unten}px;background:${T.bg};border:1.5px solid ${T.rand};
@@ -185,7 +187,7 @@ body{font-family:'Plus Jakarta Sans',sans-serif;color:${FK.weiss};background:${T
 .panel .bahnen{position:absolute;z-index:0;width:700px;height:700px;right:-300px;top:-330px;color:${T.bahnen}}
 .panel .bahnen .p{fill:${blau ? FK.weiss : FK.hellblau}}
 .treffer{display:flex;align-items:center;gap:12px;font-weight:800;font-size:${Math.round(f.faktPx*.8)}px;letter-spacing:.1em;text-transform:uppercase;color:${T.label}}
-.punkt{width:13px;height:13px;border-radius:50%;background:${FK.gruen};box-shadow:0 0 0 6px rgba(91,214,154,.22);flex:none}
+.punkt{width:13px;height:13px;border-radius:50%;background:${blau ? FK.weiss : FK.hellblau};box-shadow:0 0 0 6px ${blau ? 'rgba(255,255,255,.22)' : 'rgba(127,162,240,.25)'};flex:none}
 .job{margin-top:${Math.round(f.pad*.36)}px;font-weight:800;font-size:${f.jobPx}px;line-height:1.08;letter-spacing:-.03em;white-space:nowrap}
 .job .mwd{font-size:.6em;font-weight:700;letter-spacing:-.01em;color:${T.mwd}}
 h1{margin-top:${Math.round(f.pad*.16)}px;font-weight:800;font-size:${headPx}px;line-height:1.02;letter-spacing:-.035em}
@@ -204,7 +206,17 @@ h1 .hl{color:${T.hl}}
   padding:24px 36px;border-radius:18px;box-shadow:0 18px 40px -16px ${blau ? 'rgba(0,0,0,.45)' : 'rgba(127,162,240,.55)'}}
 .cta svg{width:${f.ctaPx+2}px;height:${f.ctaPx+2}px;stroke-width:2.6}
 .notiz{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:${f.faktPx}px;color:${T.fakt}}
+${f.quer ? `/* Querformat: Foto randlos rechts über die volle Höhe, Text links direkt auf der Fläche */
+.foto{left:auto;right:0;bottom:0;height:auto;width:${f.fotoBreite}px}
+.logo-pill{left:${f.padX}px;top:${f.padY}px;background:none;padding:0;box-shadow:none;border-radius:0}
+.panel{left:${f.padX}px;right:auto;bottom:${f.padY}px;width:${f.w - f.fotoBreite - f.padX - 56}px;background:none;border:0;border-radius:0;padding:0;overflow:visible;box-shadow:none}
+.panel .bahnen{display:none}
+.bahnen-q{position:absolute;z-index:0;width:1100px;height:1100px;left:${f.w - f.fotoBreite - 760}px;top:-560px;color:${T.bahnen}}
+.bahnen-q .p{fill:${blau ? FK.weiss : FK.hellblau}}
+.karte{left:${f.w - f.fotoBreite + 44}px;top:auto;bottom:${f.padY}px}
+.stoerer{right:auto;left:${f.w - f.fotoBreite - Math.round(S*.4)}px;top:${f.padY - 10}px}` : ''}
 </style></head><body>
+${f.quer ? '<svg class="bahnen-q" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.4"><circle cx="400" cy="400" r="170"/><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g></svg>' : ''}
 <svg class="bahnen2" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g></svg>
 <div class="foto"></div>
 <div class="logo-pill">${LOGO_SVG}</div>
@@ -264,10 +276,10 @@ function titelHtml(){
 .match{position:absolute;left:-110px;bottom:30px;display:flex;gap:12px;align-items:center;background:${FK.nacht};border:1.5px solid rgba(127,162,240,.5);
   padding:13px 20px 13px 16px;border-radius:16px;font-weight:700;font-size:21px;line-height:1.25;box-shadow:0 24px 50px -20px rgba(0,0,0,.7)}
 .match small{display:block;font-size:14px;letter-spacing:.1em;text-transform:uppercase;color:${FK.hellblauTxt};font-weight:800}
-.punkt{width:13px;height:13px;border-radius:50%;background:${FK.gruen};box-shadow:0 0 0 6px rgba(91,214,154,.2);flex:none}
-.stoerer{position:absolute;right:-40px;top:-44px;width:150px;height:150px;border-radius:50%;background:${FK.gruen};color:${FK.nacht};
-  display:flex;align-items:center;justify-content:center;text-align:center;transform:rotate(-9deg);font-weight:800;font-size:30px;line-height:.98;letter-spacing:-.04em;
-  box-shadow:0 0 0 7px rgba(91,214,154,.28),0 24px 50px -20px rgba(0,0,0,.6)}`)
+.punkt{width:13px;height:13px;border-radius:50%;background:${FK.hellblau};box-shadow:0 0 0 6px rgba(127,162,240,.25);flex:none}
+.stoerer{position:absolute;right:-40px;top:-44px;width:150px;height:150px;border-radius:50%;background:${FK.nacht};color:#fff;border:3px solid ${FK.hellblau};
+  display:flex;align-items:center;justify-content:center;text-align:center;font-weight:800;font-size:30px;line-height:.98;letter-spacing:-.04em;
+  box-shadow:0 0 0 7px rgba(127,162,240,.28),0 24px 50px -20px rgba(0,0,0,.6)}`)
   + BAHNEN.replace('class="bahnen2"', 'class="bahnen2"')
   + `<div class="links">${LOGO_SVG}<div class="claim">Dein nächster Job.<br><span>In deiner Nähe.</span></div><div class="zeile">der-fachkraefte-kompass.com</div></div>
 <div class="foto-wrap"><div class="foto"></div><div class="match"><span class="punkt"></span><span><small>Neuer Treffer</small>Anlagenmechaniker SHK<br>Neckarsulm</span></div><div class="stoerer">4-Tage-<br>Woche</div></div>
@@ -295,8 +307,23 @@ for (const m of MOTIVE) for (const [fk, f] of Object.entries(FORMATE)) {
   /* Headline so groß wie möglich: verkleinern, bis alles sauber passt. */
   for (;;) {
     await laden(creativeHtml(m, fk, f, headPx), f.w, f.h);
-    r = await page.evaluate(({ reels, fotoMinTop }) => {
+    r = await page.evaluate(({ reels, fotoMinTop, quer }) => {
       const $ = s => document.querySelector(s), box = s => $(s).getBoundingClientRect();
+      const h1El = $('h1'), rng = document.createRange(); rng.selectNodeContents(h1El);
+      const h1Zeilen = new Set([...rng.getClientRects()].filter(b => b.width > 2).map(b => Math.round(b.top / 10))).size;
+      const umbruch = h1Zeilen > h1El.querySelectorAll('br').length + 1;
+      if (quer) {
+        /* Textblock mittig zwischen Logo und Unterkante */
+        const lg = box('.logo-pill'), p0 = box('.panel'), unten = parseFloat(getComputedStyle($('.panel')).bottom);
+        const frei = (innerHeight - unten) - (lg.bottom + 44) - p0.height;
+        if (frei > 0) $('.panel').style.bottom = Math.round(unten + frei / 2) + 'px';
+        const panel = box('.panel'), logo = box('.logo-pill'), stoerer = box('.stoerer'), h1 = box('h1');
+        const zeilen = [...document.querySelectorAll('.treffer, .job, h1, .sub, .fakten span, .liste li, .fuss > *')].flatMap(e => { const r = document.createRange(); r.selectNodeContents(e); return [...r.getClientRects()]; });
+        const breit = zeilen.some(b => b.right > panel.right + 1) || [...document.querySelectorAll('.fuss > *, .fakten span, .liste li')].some(e => e.getBoundingClientRect().right > panel.right + 1);
+        const stoererUeber = zeilen.some(b => b.right > stoerer.left + 10 && b.top < stoerer.bottom - 10 && b.bottom > stoerer.top);
+        return { panelTop: Math.round(panel.top), h1unten: Math.round(h1.bottom), breit: breit || umbruch, stoererUeber, karteKollision: false,
+                 zuHoch: panel.top < logo.bottom + 44, reelsZuTief: false, font: document.fonts.check('800 20px "Plus Jakarta Sans"') };
+      }
       /* Reels: Text-Karte so weit anheben, dass die Headline über dem Overlay endet */
       if (reels) {
         const ueber = $('h1').getBoundingClientRect().bottom - (reels - 10);
@@ -315,10 +342,10 @@ for (const m of MOTIVE) for (const [fk, f] of Object.entries(FORMATE)) {
       const zeilen = [...document.querySelectorAll('.treffer, .job, h1, .sub')].flatMap(e => { const r = document.createRange(); r.selectNodeContents(e); return [...r.getClientRects()]; });
       const stoererUeber = zeilen.some(b => b.right > stoerer.left + 10 && b.top < stoerer.bottom - 10 && b.bottom > stoerer.top);
       const karteKollision = karte.right > stoerer.left - 10 || karte.top < logo.bottom + 30;
-      return { panelTop: Math.round(panel.top), h1unten: Math.round(h1.bottom), breit, stoererUeber, karteKollision,
+      return { panelTop: Math.round(panel.top), h1unten: Math.round(h1.bottom), breit: breit || umbruch, stoererUeber, karteKollision,
                zuHoch: panel.top < fotoMinTop, reelsZuTief: reels ? h1.bottom > reels : false,
                font: document.fonts.check('800 20px "Plus Jakarta Sans"') };
-    }, { reels: f.reels || 0, fotoMinTop: f.fotoMinTop });
+    }, { reels: f.reels || 0, fotoMinTop: f.fotoMinTop || 0, quer: !!f.quer });
     if ((r.breit || r.zuHoch || r.reelsZuTief || r.stoererUeber) && headPx > 58) { headPx -= 2; continue; }
     break;
   }
@@ -327,7 +354,7 @@ for (const m of MOTIVE) for (const [fk, f] of Object.entries(FORMATE)) {
     fehler++;
   }
   await page.screenshot({ path: join(META, name) });
-  console.log(`✓ meta/${name}  Headline ${headPx}px · Foto sichtbar bis y ${r.panelTop}`);
+  console.log(`✓ meta/${name}  Headline ${headPx}px · Text-Oberkante y ${r.panelTop}`);
   if (CHECK && fk === '9x16') {
     await page.evaluate(() => {
       const z = css => { const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;right:0;z-index:99;background:rgba(255,0,0,.28);' + css; document.body.appendChild(d); };

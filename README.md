@@ -158,12 +158,12 @@ node werbemittel/fachkraefte-kompass/build.mjs --check   # + Safe-Zone-Vorschau 
 ```
 
 Design 1:1 wie die übrigen Fachkräfte-Kompass-Creatives: Nachtblau
-`#0F1B2D` / Blau `#2B59C3`, Hellblau `#7FA2F0`, Grün `#5BD69A`, Plus Jakarta
+`#0F1B2D` / Blau `#2B59C3`, Hellblau `#7FA2F0` (kein Grün), Plus Jakarta
 Sans (`fachkraefte-kompass/fonts/`, SIL OFL), Original-Wortmarke
 (`fachkraefte-kompass/logo-fachkraefte-kompass.svg`, unverändert, einfarbig
-weiß), Bahn-Kreise, „Neuer Treffer" mit grünem Punkt.
+weiß), Bahn-Kreise, „Neuer Treffer" mit hellblauem Punkt.
 
-### Creatives – 6 Motive × 2 Formate
+### Creatives – 6 Motive × 3 Formate
 
 Hochformat-Aufbau auf jedem Motiv:
 
@@ -173,17 +173,22 @@ Hochformat-Aufbau auf jedem Motiv:
 - **schwebende Text-Karte** unten: „Neuer Treffer · Neckarsulm", Stelle groß
   („Anlagenmechaniker SHK (m/w/d)"), Botschaft als Headline, Haken-Fakten,
   CTA „In 60 Sek. bewerben" + „Ohne Lebenslauf" (9:16 zusätzlich Unterzeile)
-- direkt über der Karte **links die weiße Benefit-Karte**, **rechts der grüne
-  Störer „4-Tage-Woche · 3 Tage frei"**, der in die Karte hineinragt
+- direkt über der Karte **links die weiße Benefit-Karte**, **rechts der runde
+  Störer „4-Tage-Woche · 3 Tage frei"** (Nachtblau, Hellblau-Ring), der in
+  die Karte hineinragt
 
-| Motiv | Botschaft | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) |
-|---|---|---|---|
-| 01 | 4 Tage arbeiten. 3 Tage frei. | `meta/01-4-tage-woche_4x5_1080x1350.png` | `meta/01-4-tage-woche_9x16_1080x1920.png` |
-| 02 | Dein Lohn kommt. Immer. | `meta/02-geld-kommt-immer_4x5_1080x1350.png` | `meta/02-geld-kommt-immer_9x16_1080x1920.png` |
-| 03 | Ein Job, in dem du bis zur Rente bleibst. | `meta/03-bis-zur-rente_4x5_1080x1350.png` | `meta/03-bis-zur-rente_9x16_1080x1920.png` |
-| 04 | Arbeitszeiten, wie du willst. | `meta/04-arbeitszeiten-wie-du-willst_4x5_1080x1350.png` | `meta/04-arbeitszeiten-wie-du-willst_9x16_1080x1920.png` |
-| 05 | Fair verteilt. Familiär. | `meta/05-fair-und-familiaer_4x5_1080x1350.png` | `meta/05-fair-und-familiaer_9x16_1080x1920.png` |
-| 06 | Das bekommst du: (alle Benefits) | `meta/06-alle-benefits_4x5_1080x1350.png` | `meta/06-alle-benefits_9x16_1080x1920.png` |
+Querformat 1,91 : 1 (1920 × 1005, Facebook- und Instagram-Feed): Text links
+direkt auf Nachtblau/Blau, Foto randlos rechts über die volle Höhe, Störer
+auf der Kante zwischen Text und Foto, Benefit-Karte unten auf dem Foto.
+
+| Motiv | Botschaft | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) | 1,91:1 (Feed quer, 1920 × 1005) |
+|---|---|---|---|---|
+| 01 | 4 Tage arbeiten. 3 Tage frei. | `meta/01-4-tage-woche_4x5_1080x1350.png` | `meta/01-4-tage-woche_9x16_1080x1920.png` | `meta/01-4-tage-woche_quer_1920x1005.png` |
+| 02 | Dein Lohn kommt. Immer. | `meta/02-geld-kommt-immer_4x5_1080x1350.png` | `meta/02-geld-kommt-immer_9x16_1080x1920.png` | `meta/02-geld-kommt-immer_quer_1920x1005.png` |
+| 03 | Ein Job, in dem du bis zur Rente bleibst. | `meta/03-bis-zur-rente_4x5_1080x1350.png` | `meta/03-bis-zur-rente_9x16_1080x1920.png` | `meta/03-bis-zur-rente_quer_1920x1005.png` |
+| 04 | Arbeitszeiten, wie du willst. | `meta/04-arbeitszeiten-wie-du-willst_4x5_1080x1350.png` | `meta/04-arbeitszeiten-wie-du-willst_9x16_1080x1920.png` | `meta/04-arbeitszeiten-wie-du-willst_quer_1920x1005.png` |
+| 05 | Fair verteilt. Familiär. | `meta/05-fair-und-familiaer_4x5_1080x1350.png` | `meta/05-fair-und-familiaer_9x16_1080x1920.png` | `meta/05-fair-und-familiaer_quer_1920x1005.png` |
+| 06 | Das bekommst du: (alle Benefits) | `meta/06-alle-benefits_4x5_1080x1350.png` | `meta/06-alle-benefits_9x16_1080x1920.png` | `meta/06-alle-benefits_quer_1920x1005.png` |
 
 Die Aussagen zu flexiblen Arbeitszeiten, sicherem Lohn in jeder
 Auftragslage, Anstellung bis zur Rente, fairer Arbeitsteilung und
@@ -201,7 +206,7 @@ verdeckt) und meldet Verstöße.
 | Datei | Format | Hinweise |
 |---|---|---|
 | `facebook/profilbild_1080x1080.png` | 1080 × 1080 | Original-Wortmarke weiß auf Nachtblau, mittig, 860 px breit – liegt komplett im runden Beschnitt (vom Build geprüft) |
-| `facebook/titelbild_1640x856.png` | 1640 × 856 | Wortmarke + Claim „Dein nächster Job. In deiner Nähe.", Foto mit Treffer-Karte und Störer „4-Tage-Woche"; alles in der Sicherheitszone 1092 × 616 (x 274–1366, y 120–736), unten rechts frei (vom Build geprüft) |
+| `facebook/titelbild_1640x856.png` | 1640 × 856 | Wortmarke + Claim „Dein nächster Job. In deiner Nähe.", Foto mit Treffer-Karte und Störer „4-Tage-Woche" (Nachtblau, Hellblau-Ring); alles in der Sicherheitszone 1092 × 616 (x 274–1366, y 120–736), unten rechts frei (vom Build geprüft) |
 
 ### Werbetexte
 
