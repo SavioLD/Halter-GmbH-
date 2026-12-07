@@ -83,16 +83,15 @@ Koordinate), von Frage 1 bis zur Bestätigung inkl. Eingabe der Kontaktdaten:
 
 Der K.-o.-Pfad (360 und 390 px) springt ebenfalls nicht.
 
-## Lead Table
+## Bewerbungseingang (Ländle Kompass)
 
-**Noch nicht verknüpft.** `WEBHOOK_URL` im Script ist leer – die Seite läuft
-im **Testmodus**: Der Bewerber sieht die Erfolgsansicht, die Bewerbung wird
-aber **nirgends gespeichert**; der Payload steht nur in der Browser-Konsole.
-Vor dem Start der Anzeigen die URL der Kachel eintragen:
+**Verknüpft** (Commit `2717bbe`, 06.12.2026): `WEBHOOK_URL` im Script zeigt
+auf den Eingang im Ländle Kompass (Stelle → Einrichtung → Karriereseite).
+Bleibt die Adresse leer, läuft die Seite im Testmodus (nichts wird
+gespeichert, Payload nur in der Browser-Konsole).
 
-```js
-var WEBHOOK_URL = "https://…";
-```
+Achtung: Jeder vollständige Durchlauf auf der Live-Seite landet jetzt als
+echte Bewerbung im Kompass – Tests deshalb lokal mit leerer `WEBHOOK_URL`.
 
 Gesendet wird nur bei vollständiger, qualifizierter Bewerbung. Payload –
 jedes Feld genau einmal, Vor- und Nachname getrennt, **kein**
@@ -119,9 +118,8 @@ jedes Feld genau einmal, Vor- und Nachname getrennt, **kein**
 }
 ```
 
-Die Feldnamen folgen der Konvention der bisherigen Lead-Table-Anbindungen
-(`vorname`, `nachname`, `telefon`, `email` + Zusatzfelder). Sobald die Kachel
-steht: Feldnamen gegen die Kachel prüfen und einen Testeintrag absenden.
+Die Feldnamen folgen der Konvention der bisherigen Anbindungen
+(`vorname`, `nachname`, `telefon`, `email` + Zusatzfelder).
 
 ## Bildmaterial
 
@@ -195,7 +193,6 @@ mit jedem Creative kombinierbar (keine Bildbezüge).
 
 ## Noch zu prüfen
 
-- Lead-Table-Webhook eintragen (siehe oben) – bis dahin gehen Bewerbungen verloren.
 - „Vollzeit" und „ab sofort" stammen von halter-gmbh.com („Wir stellen ein").
 - Analytics-Snippet am Seitenende (`analytics.laendle-digital.com`,
   `data-website-id="halter_gmbh"`) ist wie bei den bisherigen Seiten gesetzt –
