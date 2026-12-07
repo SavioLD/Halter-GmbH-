@@ -132,9 +132,11 @@ Alles von halter-gmbh.com, Originaldateinamen beibehalten.
 | `halter-energie-gebaeudetechnik.png` | Logo in Topbar, Hero, Footer |
 | `halter-logo-quadrat.png` | Favicon, Structured Data |
 | `Heizungswartung_slider.jpg` | Hero, Creative 01, Facebook-Titelbild |
-| `Heizungssanierung_vorher.jpg` / `_nachher.jpg` | Creative 02 |
-| `Badgestaltung_Neubau_EFH_Heilbronn_01.jpg` | Creative 03 |
-| `Wilhelm_Halter_und_Sohn_Obereisesheim.jpg` | Creative 04 |
+| `Heizungssanierung_nachher.jpg` | Creative 02 |
+| `Wilhelm_Halter_und_Sohn_Obereisesheim.jpg` | Creative 03 |
+| `Badgestaltung_Neubau_EFH_Heilbronn_01.jpg` | Creative 04 |
+| `Bad_Heizungsbau_Halter_GmbH_Neckarsulm-Obereisesheim_01.jpg` | Creative 05 (blau getont) |
+| `Halter_GmbH_WP3.jpg` | Creative 06 |
 | übrige Fotos | Vorrat für weitere Motive |
 
 Bewusst **nicht** übernommen: Porträtfotos einzelner Mitarbeiter.
@@ -146,21 +148,30 @@ selben CI wie die Karriereseite: Verlauf `#18212e → #1c2f55 → #154194`,
 Akzent `#8fbdf0`, Open Sans, Logo auf weißer Plakette, hellblauer Schwung als
 wiederkehrendes Element.
 
-### Creatives – 4 Motive × 2 Formate
+### Creatives – 6 Motive × 2 Formate
 
-| Motiv | Ansatz | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) |
+Je Motiv **eine** Botschaft, riesige Headline, Stelle als Label oben
+(„Anlagenmechaniker SHK (m/w/d) gesucht"), Störer „Bewerbung in 60 Sek. ·
+ohne Lebenslauf", Foto unten mit dem hellblauen Schwung.
+
+| Motiv | Botschaft | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) |
 |---|---|---|---|
-| 01 Benefits | 4-Tage-Woche, Urlaub, Firmenwagen | `meta/01-benefits_4x5_1080x1350.png` | `meta/01-benefits_9x16_1080x1920.png` |
-| 02 Vorher/Nachher | Berufsbild: Altanlage raus, neue Heizung rein | `meta/02-vorher-nachher_4x5_1080x1350.png` | `meta/02-vorher-nachher_9x16_1080x1920.png` |
-| 03 Passt du zu uns? | Selbst-Check mit den 4 Pflichtkriterien | `meta/03-passt-du-zu-uns_4x5_1080x1350.png` | `meta/03-passt-du-zu-uns_9x16_1080x1920.png` |
-| 04 Seit 1930 | Familienbetrieb, Beständigkeit, Verantwortung | `meta/04-seit-1930_4x5_1080x1350.png` | `meta/04-seit-1930_9x16_1080x1920.png` |
+| 01 | 4 Tage arbeiten. 3 Tage frei. | `meta/01-4-tage-woche_4x5_1080x1350.png` | `meta/01-4-tage-woche_9x16_1080x1920.png` |
+| 02 | Dein Geld kommt. Immer. | `meta/02-geld-kommt-immer_4x5_1080x1350.png` | `meta/02-geld-kommt-immer_9x16_1080x1920.png` |
+| 03 | Einmal Halter. Bis zur Rente. | `meta/03-bis-zur-rente_4x5_1080x1350.png` | `meta/03-bis-zur-rente_9x16_1080x1920.png` |
+| 04 | Arbeitszeiten, wie du willst. | `meta/04-arbeitszeiten-wie-du-willst_4x5_1080x1350.png` | `meta/04-arbeitszeiten-wie-du-willst_9x16_1080x1920.png` |
+| 05 | Fair verteilt. Familiär geführt. | `meta/05-fair-und-familiaer_4x5_1080x1350.png` | `meta/05-fair-und-familiaer_9x16_1080x1920.png` |
+| 06 | Das bekommst du: (alle Benefits) | `meta/06-alle-benefits_4x5_1080x1350.png` | `meta/06-alle-benefits_9x16_1080x1920.png` |
 
-Auf Bewerberqualität ausgelegt: Jedes Motiv nennt die Stelle samt „(m/w/d)“,
-Motiv 03 zeigt die Pflichtkriterien offen (Selbstselektion), Motiv 02 und 04
-sprechen eigenverantwortliches Arbeiten an.
+Die Aussagen zu flexiblen Arbeitszeiten, sicherem Lohn in jeder
+Auftragslage, Anstellung bis zur Rente, fairer Arbeitsteilung und
+familiärem Team stammen aus dem Feedback eines ehemaligen Mitarbeiters
+(Auftraggeber, Dez. 2026) und stehen auch auf der Karriereseite
+(Karten „Warum Halter"). Sie sind als Aussagen des Betriebs formuliert,
+nicht als Zitat.
 
-9:16: Logo und Text liegen zwischen y = 260 und ≈ 1150 px – oben 14 % frei
-für die Profilzeile, unten ≈ 35 % frei für die Stories-/Reels-Bedienelemente;
+9:16: Logo und Text liegen zwischen y = 260 und ≈ 1240 px – oben 14 % frei
+für die Profilzeile, unten ≈ 35 % für die Stories-/Reels-Bedienelemente;
 dort liegt nur das Foto.
 
 ### Facebook-Seite
@@ -179,7 +190,7 @@ größere Datei vor, Profilbild damit neu ausspielen.
 ### Werbetexte
 
 `werbemittel/werbetexte.txt` – 3 Varianten (Benefit voran · Berufsbild direkt
-angesprochen · Problem-Lösung), jeweils Primärtext/Überschrift/Beschreibung,
+angesprochen · Problem-Lösung „Wie sicher ist dein Job?"), jeweils Primärtext/Überschrift/Beschreibung,
 mit jedem Creative kombinierbar (keine Bildbezüge).
 
 ## Noch zu prüfen
