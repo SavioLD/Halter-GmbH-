@@ -161,18 +161,20 @@ Design 1:1 wie die übrigen Fachkräfte-Kompass-Creatives: Nachtblau
 `#0F1B2D` / Blau `#2B59C3`, Hellblau `#7FA2F0`, Grün `#5BD69A`, Plus Jakarta
 Sans (`fachkraefte-kompass/fonts/`, SIL OFL), Original-Wortmarke
 (`fachkraefte-kompass/logo-fachkraefte-kompass.svg`, unverändert, einfarbig
-weiß), Bahn-Kreise, Foto mit versetzter Kontur, Karte „Neuer Treffer".
+weiß), Bahn-Kreise, „Neuer Treffer" mit grünem Punkt.
 
 ### Creatives – 6 Motive × 2 Formate
 
-Aufbau auf jedem Motiv:
+Hochformat-Aufbau auf jedem Motiv:
 
-- **Foto** groß, hell (nur leicht aufgehellt, keine Abdunklung)
-- **Karte „Neuer Treffer · Anlagenmechaniker SHK · Neckarsulm"** oben rechts
-- **grüner Störer „4-Tage-Woche · 3 Tage frei"** auf jedem Foto
-- **weiße Info-Karte** mit einem weiteren Benefit pro Motiv
-- **Stelle groß**: „Anlagenmechaniker SHK (m/w/d)", darunter die Botschaft als
-  Headline, Unterzeile, Haken-Fakten, CTA „In 60 Sek. bewerben" + „Ohne Lebenslauf"
+- **Foto randlos** über die volle Breite, von der Oberkante bis hinter die
+  Text-Karte – hell, nur leicht aufgehellt, keine Abdunklung; darauf oben
+  links nur das Logo (auf Nachtblau-Plakette)
+- **schwebende Text-Karte** unten: „Neuer Treffer · Neckarsulm", Stelle groß
+  („Anlagenmechaniker SHK (m/w/d)"), Botschaft als Headline, Haken-Fakten,
+  CTA „In 60 Sek. bewerben" + „Ohne Lebenslauf" (9:16 zusätzlich Unterzeile)
+- direkt über der Karte **links die weiße Benefit-Karte**, **rechts der grüne
+  Störer „4-Tage-Woche · 3 Tage frei"**, der in die Karte hineinragt
 
 | Motiv | Botschaft | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) |
 |---|---|---|---|
@@ -189,9 +191,10 @@ familiärem Team stammen aus dem Feedback eines ehemaligen Mitarbeiters
 (Auftraggeber, Dez. 2026) und stehen auch auf der Karriereseite. Sie sind
 als Aussagen zur Stelle formuliert, nicht als Zitat.
 
-9:16: oben 250 px und unten 330 px ohne Inhalt (Stories). Stelle, Headline
-und Störer enden über y = 1250 px (Reels-Overlay); darunter nur Fakten und
-CTA. Der Build prüft das und meldet Verstöße.
+9:16: oben 250 px nur Foto, unten 330 px nur Fläche (Stories). Stelle und
+Headline enden über y = 1250 px (Reels-Overlay); darunter nur Unterzeile,
+Fakten und CTA. Der Build prüft das (und dass der Störer keinen Text
+verdeckt) und meldet Verstöße.
 
 ### Facebook-Seite (Fachkräfte Kompass)
 

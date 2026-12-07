@@ -6,13 +6,14 @@
    kein Name des Arbeitgebers. Bildmaterial: helle Baustellen- und
    Technikfotos aus ../../bilder/ (ohne Firmenaufdrucke ausgewählt).
 
-   Design 1:1 wie die übrigen Fachkräfte-Kompass-Creatives:
+   Design wie die übrigen Fachkräfte-Kompass-Creatives:
      - Nachtblau #0F1B2D, Blau #2B59C3, Hellblau #7FA2F0, Grün #5BD69A
      - Plus Jakarta Sans, Headline 800
      - Original-Logo (logo-fachkraefte-kompass.svg, einfarbig)
-     - Bahn-Kreise, Foto mit versetzter Kontur, Karte „Neuer Treffer“,
-       weiße Info-Karte, Eyebrow-Pill, Haken-Fakten
-   Neu für diese Kampagne: runder Störer „4-Tage-Woche“ auf jedem Motiv.
+     - Bahn-Kreise, „Neuer Treffer“ mit grünem Punkt, weiße Info-Karte,
+       Haken-Fakten
+   Hochformat: Foto randlos über die volle Breite, Text als schwebende
+   Karte darüber, runder Störer „4-Tage-Woche“ auf jedem Motiv.
 
      node werbemittel/fachkraefte-kompass/build.mjs           alles rendern
      node werbemittel/fachkraefte-kompass/build.mjs --check   + Safe-Zone-Vorschau
@@ -65,25 +66,24 @@ const BAHNEN = `<svg class="bahnen" viewBox="0 0 800 800" aria-hidden="true"><g 
 <svg class="bahnen2" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g></svg>`;
 
 /* ---------- Motive ----------
-   Jede Headline beginnt mit der Stelle; die Botschaft steht darunter groß.
-   Der Störer „4-Tage-Woche“ sitzt auf jedem Foto. */
-const JOB  = 'Anlagenmechaniker SHK <span class="mwd">(m/w/d)</span>';
-const MATCH = ['Neuer Treffer', 'Anlagenmechaniker SHK · Neckarsulm'];
+   Hochformat-Aufbau: Foto randlos über die volle Breite von oben, darauf
+   nur das Logo. Unten schwebt die Text-Karte (Stelle groß + Botschaft +
+   CTA); direkt darüber links die weiße Benefit-Karte, rechts der grüne
+   Störer „4-Tage-Woche“ – auf jedem Motiv an derselben Stelle. */
+const JOB = 'Anlagenmechaniker SHK <span class="mwd">(m/w/d)</span>';
 const MOTIVE = [
   {
     datei: '01-4-tage-woche', theme: 'nacht',
-    foto: 'Heizungswartung_slider.jpg', pos: { '4x5': '62% 40%', '9x16': '74% 40%' },
+    foto: 'Heizungswartung_slider.jpg', pos: { '4x5': '92% 30%', '9x16': '91% 30%' },
     karte: { icon: 'uhr', titel: 'Sehr flexible Arbeitszeiten', text: 'Work-Life-Balance, wie du willst' },
-    eyebrow: 'Familienbetrieb · Neckarsulm',
     head: '4 Tage arbeiten.<br><span class="hl">3 Tage frei.</span>',
-    sub: 'Jede Woche ein langes Wochenende – und trotzdem ein sicherer Job im Handwerk.',
+    sub: 'Jede Woche ein langes Wochenende – bei einem Familienbetrieb in Neckarsulm.',
     fakten: ['6 Wochen Urlaub', 'Firmenwagen', 'Lohn immer sicher']
   },
   {
     datei: '02-geld-kommt-immer', theme: 'blau',
-    foto: 'Halter_GmbH_WP1.jpg', pos: { '4x5': '50% 42%', '9x16': '55% 50%' },
+    foto: 'Halter_GmbH_WP1.jpg', pos: { '4x5': '50% 45%', '9x16': '55% 50%' },
     karte: { icon: 'schild', titel: 'Lohn immer sicher', text: 'in Höhen und Tiefen' },
-    eyebrow: 'Familienbetrieb · Neckarsulm',
     head: 'Dein Lohn kommt.<br><span class="hl">Immer.</span>',
     sub: 'Volle Auftragsbücher oder ruhige Wochen – auf dein Geld ist Verlass.',
     fakten: ['4-Tage-Woche', 'Job bis zur Rente', 'Familiäres Team']
@@ -92,140 +92,129 @@ const MOTIVE = [
     datei: '03-bis-zur-rente', theme: 'nacht',
     foto: 'Thermische_Solaranlage_Halter_GmbH.jpg', pos: { '4x5': '50% 50%', '9x16': '40% 50%' },
     karte: { icon: 'haus', titel: 'Familienbetrieb seit 1930', text: 'Hier wird langfristig gedacht' },
-    eyebrow: 'Sicherer Arbeitsplatz · Neckarsulm',
     head: 'Ein Job, in dem du<br><span class="hl">bis zur Rente bleibst.</span>',
     sub: 'Wer passt, bleibt – mit 4-Tage-Woche und einem Lohn, der immer kommt.',
     fakten: ['4-Tage-Woche', 'Fair aufgeteilt', '6 Wochen Urlaub']
   },
   {
     datei: '04-arbeitszeiten-wie-du-willst', theme: 'blau',
-    foto: 'Badgestaltung_Neubau_EFH_Heilbronn_01.jpg', pos: { '4x5': '50% 58%', '9x16': '55% 55%' },
+    foto: 'Badgestaltung_Neubau_EFH_Heilbronn_01.jpg', pos: { '4x5': '50% 50%', '9x16': '58% 50%' },
     karte: { icon: 'sonne', titel: '6 Wochen Urlaub', text: 'plus Urlaubs- &amp; Weihnachtsgeld' },
-    eyebrow: 'Familienbetrieb · Neckarsulm',
     head: 'Arbeitszeiten,<br><span class="hl">wie du willst.</span>',
     sub: 'Sehr flexible Arbeitszeiten plus 4-Tage-Woche – Work-Life-Balance, die wirklich ankommt.',
     fakten: ['Lohn immer sicher', 'Firmenwagen', 'Familiäres Team']
   },
   {
     datei: '05-fair-und-familiaer', theme: 'nacht', hell: 1.08,
-    foto: 'Verlegung_von_Lueftungsleitungen.jpg', pos: { '4x5': '50% 62%', '9x16': '22% 60%' },
+    foto: 'Verlegung_von_Lueftungsleitungen.jpg', pos: { '4x5': '8% 50%', '9x16': '14% 50%' },
     karte: { icon: 'team', titel: 'Echter Arbeitsgeist', text: 'Ein Team wie eine Familie' },
-    eyebrow: 'Familienbetrieb seit 1930 · Neckarsulm',
     head: 'Fair verteilt.<br><span class="hl">Familiär.</span>',
-    sub: 'Die Arbeit wird fair aufgeteilt, der Zusammenhalt stimmt – auf der Baustelle und danach.',
+    sub: 'Die Arbeit wird fair aufgeteilt, der Zusammenhalt stimmt – seit 1930.',
     fakten: ['4-Tage-Woche', 'Flexible Zeiten', 'Lohn immer sicher']
   },
   {
     datei: '06-alle-benefits', theme: 'blau',
-    foto: 'Halter_GmbH_WP3.jpg', pos: { '4x5': '50% 40%', '9x16': '50% 45%' },
+    foto: 'Halter_GmbH_WP3.jpg', pos: { '4x5': '50% 45%', '9x16': '45% 50%' },
     karte: { icon: 'auto', titel: 'Firmenwagen &amp; Handy', text: 'für deine Einsätze beim Kunden' },
-    eyebrow: 'Familienbetrieb · Neckarsulm',
     head: '<span class="hl">Das bekommst du:</span>',
-    liste: [
-      '4-Tage-Woche',
-      'Flexible Arbeitszeiten',
-      'Lohn immer sicher',
-      'Job bis zur Rente',
-      'Fair &amp; familiär',
-      '6 Wochen Urlaub'
-    ]
+    liste: ['4-Tage-Woche', 'Flexible Arbeitszeiten', 'Lohn immer sicher', 'Job bis zur Rente', 'Fair &amp; familiär', '6 Wochen Urlaub']
   }
 ];
 
 /* ---------- Formate ----------
    9:16: oben 250 px / unten 330 px überdecken Stories/Reels – dort nur
-   Fläche und Bahn-Kreise, kein Text. In Reels liegt das Overlay (Profil,
-   Caption, Button) zusätzlich ab ca. y 1250: Stelle, Headline und Störer
-   enden darüber, darunter nur Fakten und CTA. */
+   Foto bzw. Fläche, kein Text. In Reels liegt das Overlay (Profil, Caption,
+   Button) zusätzlich ab ca. y 1250: Stelle und Headline enden darüber,
+   darunter nur Unterzeile, Fakten und CTA. */
 const FORMATE = {
-  '4x5':  { w:1080, h:1350, suffix:'4x5_1080x1350',  padTop:58,  padBottom:62,  padX:64, logoH:40, headPx:80, subPx:29, faktPx:25, ctaPx:30, listePx:27, gap:30, karteTitel:24, stoerer:224, foto:{ ziel:44, min:300, max:600 } },
-  '9x16': { w:1080, h:1920, suffix:'9x16_1080x1920', padTop:250, padBottom:330, padX:64, logoH:42, headPx:80, subPx:31, faktPx:26, ctaPx:32, listePx:29, gap:36, karteTitel:25, stoerer:236, foto:{ ziel:52, min:380, max:760 }, reels:1250 }
+  '4x5':  { w:1080, h:1350, suffix:'4x5_1080x1350',  rand:36, oben:40,  unten:36,  logoH:34, headPx:82, jobPx:46, subPx:28, faktPx:24, ctaPx:29, listePx:26, pad:44, karteTitel:23, stoerer:236, mitSub:false, fotoMinTop:560 },
+  '9x16': { w:1080, h:1920, suffix:'9x16_1080x1920', rand:36, oben:272, unten:330, logoH:38, headPx:84, jobPx:48, subPx:30, faktPx:26, ctaPx:31, listePx:28, pad:48, karteTitel:25, stoerer:256, mitSub:true,  fotoMinTop:820, reels:1250 }
 };
 
 /* ---------- Template ---------- */
 function creativeHtml(m, fk, f, headPx){
   const blau = m.theme === 'blau';
   const T = blau
-    ? { bg: FK.blau, hl: FK.nacht, sub: '#E4EBFB', eyebrowTxt: FK.weiss, eyebrowBg: 'rgba(15,27,45,.22)', eyebrowRand: 'rgba(255,255,255,.35)', punkt: FK.weiss,
-        bahnen: 'rgba(255,255,255,.18)', bahnPunkt: FK.weiss, ctaBg: FK.weiss, ctaTxt: FK.blau, kontur: FK.weiss, faktIcon: FK.weiss, job: FK.weiss, mwd: FK.blauHell }
-    : { bg: FK.nacht, hl: FK.hellblau, sub: '#D3DBE8', eyebrowTxt: FK.hellblauTxt, eyebrowBg: 'rgba(127,162,240,.12)', eyebrowRand: 'rgba(127,162,240,.3)', punkt: FK.hellblau,
-        bahnen: 'rgba(127,162,240,.22)', bahnPunkt: FK.hellblau, ctaBg: FK.hellblau, ctaTxt: FK.nacht, kontur: FK.hellblau, faktIcon: FK.hellblau, job: FK.weiss, mwd: FK.hellblauTxt };
+    ? { bg: FK.blau, hl: FK.nacht, sub: '#E4EBFB', label: FK.weiss, rand: 'rgba(255,255,255,.28)', bahnen: 'rgba(255,255,255,.16)',
+        ctaBg: FK.weiss, ctaTxt: FK.blau, faktIcon: FK.weiss, fakt: FK.weiss, mwd: FK.blauHell }
+    : { bg: FK.nacht, hl: FK.hellblau, sub: '#D3DBE8', label: FK.hellblauTxt, rand: 'rgba(127,162,240,.35)', bahnen: 'rgba(127,162,240,.2)',
+        ctaBg: FK.hellblau, ctaTxt: FK.nacht, faktIcon: FK.hellblau, fakt: '#C9D3E3', mwd: FK.hellblauTxt };
   const S = f.stoerer;
 
   const karte  = `<div class="karte"><span class="k-icon">${svg(m.karte.icon)}</span><span class="k-text"><strong>${m.karte.titel}</strong><span>${m.karte.text}</span></span></div>`;
   const fakten = m.fakten ? `<div class="fakten">${m.fakten.map(x => `<span>${HAKEN_KREIS}${x}</span>`).join('')}</div>` : '';
   const liste  = m.liste ? `<ol class="liste">${m.liste.map(x => `<li><span class="nr">${svg('haken')}</span><span>${x}</span></li>`).join('')}</ol>` : '';
   /* Begriffe mit Bindestrich nicht umbrechen */
-  const sub    = m.sub ? `<p class="sub">${m.sub.replace(/(4-Tage-Woche|Work-Life-Balance)/g, '<span class="nw">$1</span>')}</p>` : '';
-  const stoerer = `<div class="stoerer"><b>4-Tage-<br>Woche</b><small>3 Tage frei</small></div>`;
+  const sub    = f.mitSub && m.sub ? `<p class="sub">${m.sub.replace(/(4-Tage-Woche|Work-Life-Balance)/g, '<span class="nw">$1</span>')}</p>` : '';
 
   return `<!doctype html><html lang="de"><head><meta charset="utf-8"><style>
 ${FONT}
 *{margin:0;padding:0;box-sizing:border-box}
 html,body{width:${f.w}px;height:${f.h}px}
 body{font-family:'Plus Jakarta Sans',sans-serif;color:${FK.weiss};background:${T.bg};position:relative;overflow:hidden}
-.bahnen{position:absolute;width:${Math.round(f.w*1.3)}px;height:${Math.round(f.w*1.3)}px;right:-${Math.round(f.w*.55)}px;top:${f.padTop - Math.round(f.w*.38)}px;color:${T.bahnen};opacity:.7;z-index:0}
-.bahnen .p{fill:${T.bahnPunkt}}
-.bahnen2{position:absolute;width:${Math.round(f.w*1.1)}px;height:${Math.round(f.w*1.1)}px;left:-${Math.round(f.w*.72)}px;bottom:-${Math.round(f.w*.62)}px;color:${T.bahnen};z-index:0;opacity:.5}
-.frame{position:absolute;inset:${f.padTop}px ${f.padX}px ${f.padBottom}px;display:flex;flex-direction:column;z-index:2}
-.logo{height:${f.logoH}px;width:${Math.round(f.logoH*LOGO_RATIO)}px;align-self:flex-start;color:${FK.weiss};display:block;flex:0 0 auto}
+.bahnen2{position:absolute;width:${Math.round(f.w*1.1)}px;height:${Math.round(f.w*1.1)}px;left:-${Math.round(f.w*.6)}px;bottom:-${Math.round(f.w*.62)}px;color:${T.bahnen};z-index:0}
 
-.foto-wrap{position:relative;margin-top:${f.gap}px;margin-right:22px;height:420px;flex:0 0 auto}
-.foto-wrap::before{content:"";position:absolute;inset:22px -22px -22px 22px;border-radius:28px;border:3px solid ${T.kontur};opacity:.5}
-.foto{position:absolute;inset:0;border-radius:28px;overflow:hidden;
-  background:url('${bild(m.foto)}') ${m.pos[fk]}/cover no-repeat;box-shadow:0 40px 80px -40px rgba(0,0,0,.7);
+/* Foto randlos, volle Breite, von oben bis hinter die Text-Karte */
+.foto{position:absolute;left:0;right:0;top:0;height:900px;z-index:1;
+  background:url('${bild(m.foto)}') ${m.pos[fk]}/cover no-repeat;
   filter:brightness(${m.hell || 1.05}) saturate(1.1) contrast(1.04)}
-.match{position:absolute;z-index:3;right:-34px;top:28px;display:flex;gap:14px;align-items:center;background:${FK.nacht};color:${FK.weiss};
-  border:1.5px solid rgba(127,162,240,.5);padding:15px 22px 15px 18px;border-radius:18px;font-weight:700;font-size:${Math.round(f.karteTitel*.92)}px;
-  box-shadow:0 24px 50px -20px rgba(0,0,0,.7);line-height:1.25}
-.match small{display:block;font-size:${Math.round(f.karteTitel*.62)}px;letter-spacing:.1em;text-transform:uppercase;color:${FK.hellblauTxt};font-weight:800}
-.punkt{width:14px;height:14px;border-radius:50%;background:${FK.gruen};box-shadow:0 0 0 7px rgba(91,214,154,.2);flex:none}
-.karte{position:absolute;z-index:3;left:-30px;bottom:30px;display:flex;gap:16px;align-items:center;background:#fff;color:${FK.nacht};
-  padding:16px 24px 16px 16px;border-radius:18px;box-shadow:0 24px 50px -20px rgba(0,0,0,.6)}
+
+.logo-pill{position:absolute;z-index:4;left:${f.rand}px;top:${f.oben}px;background:${FK.nacht};border-radius:16px;
+  padding:${Math.round(f.logoH*.5)}px ${Math.round(f.logoH*.72)}px;box-shadow:0 18px 40px -18px rgba(0,0,0,.55)}
+.logo{display:block;height:${f.logoH}px;width:${Math.round(f.logoH*LOGO_RATIO)}px;color:#fff}
+
+.karte{position:absolute;z-index:4;left:${f.rand + 20}px;top:0;display:flex;gap:16px;align-items:center;background:#fff;color:${FK.nacht};
+  padding:16px 26px 16px 16px;border-radius:18px;box-shadow:0 24px 50px -18px rgba(0,0,0,.5)}
 .k-icon{flex:none;display:grid;place-items:center;width:58px;height:58px;border-radius:14px;background:${FK.blau};color:#fff}
 .k-icon svg{width:29px;height:29px}
 .k-text{display:flex;flex-direction:column;line-height:1.25}
 .k-text strong{font-size:${f.karteTitel}px;font-weight:800}
 .k-text span{font-size:${Math.round(f.karteTitel*.76)}px;color:${FK.text2};font-weight:500}
 
-/* Störer 4-Tage-Woche */
-.stoerer{position:absolute;z-index:4;right:-50px;bottom:-${Math.round(S*.3)}px;width:${S}px;height:${S}px;border-radius:50%;
+.stoerer{position:absolute;z-index:5;right:${f.rand - 10}px;top:0;width:${S}px;height:${S}px;border-radius:50%;
   background:${FK.gruen};color:${FK.nacht};display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;
-  transform:rotate(-9deg);box-shadow:0 0 0 9px rgba(91,214,154,.28),0 28px 56px -20px rgba(0,0,0,.65)}
+  transform:rotate(-9deg);box-shadow:0 0 0 9px rgba(91,214,154,.3),0 28px 56px -20px rgba(0,0,0,.6)}
 .stoerer b{font-weight:800;font-size:${Math.round(S*.19)}px;line-height:.98;letter-spacing:-.04em}
 .stoerer small{margin-top:${Math.round(S*.04)}px;font-weight:800;font-size:${Math.round(S*.092)}px;letter-spacing:.02em;
   background:${FK.nacht};color:${FK.gruen};padding:${Math.round(S*.022)}px ${Math.round(S*.06)}px;border-radius:999px}
 
-.text{margin-top:${f.gap + 22}px;display:flex;flex-direction:column;align-items:flex-start;max-width:${f.w - 2*f.padX - Math.round(S*.62)}px}
-.eyebrow{display:inline-flex;align-items:center;gap:12px;font-weight:800;font-size:${Math.round(f.subPx*.66)}px;letter-spacing:.1em;text-transform:uppercase;
-  color:${T.eyebrowTxt};background:${T.eyebrowBg};border:1.5px solid ${T.eyebrowRand};padding:10px 20px 10px 16px;border-radius:999px;margin-bottom:${Math.round(f.gap*.6)}px}
-.eyebrow::before{content:"";width:10px;height:10px;border-radius:50%;background:${T.punkt}}
-.job{font-weight:800;font-size:${Math.round(f.headPx*.6)}px;line-height:1.08;letter-spacing:-.03em;color:${T.job};margin-bottom:${Math.round(f.gap*.3)}px;white-space:nowrap}
-.job .mwd{font-size:.62em;font-weight:700;letter-spacing:-.01em;color:${T.mwd}}
-h1{font-weight:800;font-size:${headPx}px;line-height:1.02;letter-spacing:-.035em;color:${FK.weiss}}
+/* Text-Karte */
+.panel{position:absolute;z-index:3;left:${f.rand}px;right:${f.rand}px;bottom:${f.unten}px;background:${T.bg};border:1.5px solid ${T.rand};
+  border-radius:34px;padding:${f.pad}px ${f.pad}px ${f.pad}px;overflow:hidden;box-shadow:0 40px 90px -30px rgba(0,0,0,.55)}
+.panel > *{position:relative;z-index:1}
+.panel .bahnen{position:absolute;z-index:0;width:700px;height:700px;right:-300px;top:-330px;color:${T.bahnen}}
+.panel .bahnen .p{fill:${blau ? FK.weiss : FK.hellblau}}
+.treffer{display:flex;align-items:center;gap:12px;font-weight:800;font-size:${Math.round(f.faktPx*.8)}px;letter-spacing:.1em;text-transform:uppercase;color:${T.label}}
+.punkt{width:13px;height:13px;border-radius:50%;background:${FK.gruen};box-shadow:0 0 0 6px rgba(91,214,154,.22);flex:none}
+.job{margin-top:${Math.round(f.pad*.36)}px;font-weight:800;font-size:${f.jobPx}px;line-height:1.08;letter-spacing:-.03em;white-space:nowrap}
+.job .mwd{font-size:.6em;font-weight:700;letter-spacing:-.01em;color:${T.mwd}}
+h1{margin-top:${Math.round(f.pad*.16)}px;font-weight:800;font-size:${headPx}px;line-height:1.02;letter-spacing:-.035em}
 h1 .hl{color:${T.hl}}
 .nw{white-space:nowrap}
-.sub{margin-top:${Math.round(f.gap*.6)}px;font-weight:500;font-size:${f.subPx}px;line-height:1.4;color:${T.sub}}
-.fakten{display:flex;flex-wrap:wrap;gap:12px 28px;margin-top:${Math.round(f.gap*.7)}px;font-weight:600;font-size:${f.faktPx}px;color:${blau ? FK.weiss : '#C9D3E3'}}
-.fakten span{display:inline-flex;align-items:center;gap:10px;white-space:nowrap}
+.sub{margin-top:${Math.round(f.pad*.4)}px;font-weight:500;font-size:${f.subPx}px;line-height:1.4;color:${T.sub}}
+.fakten{display:flex;flex-wrap:wrap;gap:10px 26px;margin-top:${Math.round(f.pad*.5)}px;font-weight:600;font-size:${f.faktPx}px;color:${T.fakt}}
+.fakten span{display:inline-flex;align-items:center;gap:9px;white-space:nowrap}
 .hk{width:${f.faktPx+6}px;height:${f.faktPx+6}px;color:${T.faktIcon};flex:none}
-.liste{list-style:none;margin-top:${Math.round(f.gap*.6)}px;display:grid;grid-template-columns:1fr 1fr;gap:2px 8px;padding:12px 6px;border-radius:20px;
-  background:${blau ? 'rgba(15,27,45,.22)' : 'rgba(127,162,240,.08)'};border:1.5px solid ${blau ? 'rgba(255,255,255,.28)' : 'rgba(127,162,240,.22)'};width:${f.w - 2*f.padX}px}
-.liste li{display:grid;grid-template-columns:${f.listePx+14}px minmax(0,1fr);gap:14px;align-items:center;padding:9px 16px;font-weight:700;font-size:${f.listePx}px;line-height:1.25}
-.liste li:first-child span:last-child{color:${FK.weiss};font-weight:800}
+.liste{list-style:none;margin-top:${Math.round(f.pad*.45)}px;display:grid;grid-template-columns:1fr 1fr;gap:4px 10px}
+.liste li{display:grid;grid-template-columns:${f.listePx+14}px minmax(0,1fr);gap:14px;align-items:center;padding:7px 0;font-weight:700;font-size:${f.listePx}px;line-height:1.25;white-space:nowrap}
 .nr{display:grid;place-items:center;width:${f.listePx+14}px;height:${f.listePx+14}px;border-radius:50%;background:#fff;color:${FK.blau}}
 .nr svg{width:${Math.round(f.listePx*.75)}px;height:${Math.round(f.listePx*.75)}px;stroke-width:3}
-
-.fuss{margin-top:auto;display:flex;align-items:center;gap:26px}
+.fuss{margin-top:${Math.round(f.pad*.62)}px;display:flex;align-items:center;gap:24px}
 .cta{display:inline-flex;align-items:center;gap:16px;background:${T.ctaBg};color:${T.ctaTxt};font-weight:800;font-size:${f.ctaPx}px;letter-spacing:-.01em;
-  padding:26px 38px;border-radius:18px;box-shadow:0 18px 40px -16px ${blau ? 'rgba(0,0,0,.45)' : 'rgba(127,162,240,.55)'}}
+  padding:24px 36px;border-radius:18px;box-shadow:0 18px 40px -16px ${blau ? 'rgba(0,0,0,.45)' : 'rgba(127,162,240,.55)'}}
 .cta svg{width:${f.ctaPx+2}px;height:${f.ctaPx+2}px;stroke-width:2.6}
-.notiz{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:${f.faktPx}px;color:${blau ? FK.weiss : '#C9D3E3'}}
+.notiz{display:inline-flex;align-items:center;gap:10px;font-weight:600;font-size:${f.faktPx}px;color:${T.fakt}}
 </style></head><body>
-${BAHNEN}
-<div class="frame">${LOGO_SVG}
-  <div class="foto-wrap"><div class="foto"></div><div class="match"><span class="punkt"></span><span><small>${MATCH[0]}</small>${MATCH[1]}</span></div>${karte}${stoerer}</div>
-  <div class="text"><div class="eyebrow">${m.eyebrow}</div><div class="job">${JOB}</div><h1>${m.head}</h1>${sub}${liste}${fakten}</div>
+<svg class="bahnen2" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g></svg>
+<div class="foto"></div>
+<div class="logo-pill">${LOGO_SVG}</div>
+${karte}
+<div class="stoerer"><b>4-Tage-<br>Woche</b><small>3 Tage frei</small></div>
+<div class="panel">
+  <svg class="bahnen" viewBox="0 0 800 800" aria-hidden="true"><g fill="none" stroke="currentColor" stroke-width="1.6"><circle cx="400" cy="400" r="170"/><circle cx="400" cy="400" r="270"/><circle cx="400" cy="400" r="375"/></g><circle class="p" cx="139" cy="470" r="9"/></svg>
+  <div class="treffer"><span class="punkt"></span>Neuer Treffer · Neckarsulm</div>
+  <div class="job">${JOB}</div>
+  <h1>${m.head}</h1>${sub}${liste}${fakten}
   <div class="fuss"><div class="cta">In 60 Sek. bewerben${svg('pfeil')}</div><div class="notiz">${HAKEN_KREIS}Ohne Lebenslauf</div></div>
 </div>
 </body></html>`;
@@ -303,46 +292,47 @@ async function laden(html, w, h){
 for (const m of MOTIVE) for (const [fk, f] of Object.entries(FORMATE)) {
   const name = `${m.datei}_${f.suffix}.png`;
   let r, headPx = f.headPx;
-  /* Headline so groß wie möglich: verkleinern, bis Text + CTA sauber passen. */
+  /* Headline so groß wie möglich: verkleinern, bis alles sauber passt. */
   for (;;) {
     await laden(creativeHtml(m, fk, f, headPx), f.w, f.h);
-    /* Foto füllt den freien Platz zwischen Text und CTA. */
-    await page.evaluate(({ ziel, min, max, reelsGrenze }) => {
-      const wrap = document.querySelector('.foto-wrap'), fb = document.querySelector('.frame').getBoundingClientRect();
-      const t = document.querySelector('.text').getBoundingClientRect(), fu = document.querySelector('.fuss').getBoundingClientRect();
-      const frei = (fu.top - t.bottom) + Math.min(0, fb.bottom - fu.bottom);
-      wrap.style.height = Math.max(min, Math.min(max, wrap.getBoundingClientRect().height + frei - ziel)) + 'px';
-      /* Reels: Overlay ab ca. y 1250 – Stelle, Headline und Störer bleiben darüber. */
-      if (reelsGrenze) {
-        const h1 = document.querySelector('h1').getBoundingClientRect();
-        if (h1.bottom > reelsGrenze) wrap.style.height = Math.max(min, wrap.getBoundingClientRect().height - (h1.bottom - reelsGrenze)) + 'px';
+    r = await page.evaluate(({ reels, fotoMinTop }) => {
+      const $ = s => document.querySelector(s), box = s => $(s).getBoundingClientRect();
+      /* Reels: Text-Karte so weit anheben, dass die Headline über dem Overlay endet */
+      if (reels) {
+        const ueber = $('h1').getBoundingClientRect().bottom - (reels - 10);
+        if (ueber > 0) $('.panel').style.bottom = (parseFloat(getComputedStyle($('.panel')).bottom) + ueber) + 'px';
       }
-    }, { ...f.foto, reelsGrenze: f.reels || 0 });
-    r = await page.evaluate(() => {
-      const fb = document.querySelector('.frame').getBoundingClientRect();
-      const t = document.querySelector('.text').getBoundingClientRect(), fu = document.querySelector('.fuss').getBoundingClientRect();
-      const st = document.querySelector('.stoerer').getBoundingClientRect();
-      const textEl = [...document.querySelectorAll('.text h1, .text .job, .text .sub, .text .fakten, .text .eyebrow')];
-      const stoererUeber = textEl.some(e => { const b = e.getBoundingClientRect(); return b.right > st.left + 8 && b.top < st.bottom - 8 && b.bottom > st.top; });
-      const breit = [...document.querySelectorAll('.text *, .fuss *')].filter(e => !e.closest('svg')).some(e => e.getBoundingClientRect().right > innerWidth - 40);
-      const raus = [...document.querySelectorAll('.match, .karte, .stoerer')].some(e => { const b = e.getBoundingClientRect(); return b.left < 0 || b.right > innerWidth; });
-      return { h1unten: Math.round(document.querySelector('h1').getBoundingClientRect().bottom), ueberlauf: Math.round(fu.bottom - fb.bottom), luecke: Math.round(fu.top - t.bottom), breit, raus, stoererUeber,
-               font: document.fonts.check('800 20px "Plus Jakarta Sans"'), foto: Math.round(document.querySelector('.foto-wrap').getBoundingClientRect().height) };
-    });
-    const reelsZuTief = f.reels && r.h1unten > f.reels;
-    if ((r.ueberlauf > 0 || r.luecke < 30 || r.breit || reelsZuTief) && headPx > 56) { headPx -= 3; continue; }
-    if (reelsZuTief) { console.error(`✗ ${name}: Headline endet bei y ${r.h1unten} (Reels-Overlay ab ${f.reels})`); fehler++; }
+      const panel = box('.panel');
+      /* Foto endet 140 px hinter der Oberkante der Text-Karte */
+      $('.foto').style.height = Math.round(panel.top + 140) + 'px';
+      /* Benefit-Karte links und Störer rechts sitzen direkt über der Text-Karte */
+      const k = $('.karte'); k.style.top = Math.round(panel.top - k.offsetHeight - 24) + 'px';
+      const st = $('.stoerer'); st.style.top = Math.round(panel.top - st.offsetHeight * .72) + 'px';
+      const logo = box('.logo-pill'), karte = box('.karte'), stoerer = box('.stoerer'), h1 = box('h1');
+      const innenRechts = panel.right - 40;
+      const breit = [...document.querySelectorAll('.panel *')].filter(e => !e.closest('svg') || e.classList.contains('hk')).some(e => e.getBoundingClientRect().right > innenRechts + 1);
+      /* tatsächliche Textzeilen (nicht die Blockbreite) gegen den Störer prüfen */
+      const zeilen = [...document.querySelectorAll('.treffer, .job, h1, .sub')].flatMap(e => { const r = document.createRange(); r.selectNodeContents(e); return [...r.getClientRects()]; });
+      const stoererUeber = zeilen.some(b => b.right > stoerer.left + 10 && b.top < stoerer.bottom - 10 && b.bottom > stoerer.top);
+      const karteKollision = karte.right > stoerer.left - 10 || karte.top < logo.bottom + 30;
+      return { panelTop: Math.round(panel.top), h1unten: Math.round(h1.bottom), breit, stoererUeber, karteKollision,
+               zuHoch: panel.top < fotoMinTop, reelsZuTief: reels ? h1.bottom > reels : false,
+               font: document.fonts.check('800 20px "Plus Jakarta Sans"') };
+    }, { reels: f.reels || 0, fotoMinTop: f.fotoMinTop });
+    if ((r.breit || r.zuHoch || r.reelsZuTief || r.stoererUeber) && headPx > 58) { headPx -= 2; continue; }
     break;
   }
-  if (r.ueberlauf > 0 || r.luecke < 30 || r.breit || r.raus || r.stoererUeber || !r.font) {
-    console.error(`✗ ${name}: Überlauf ${r.ueberlauf}px · Text→CTA ${r.luecke}px · zu breit ${r.breit} · Karte raus ${r.raus} · Störer überdeckt Text ${r.stoererUeber} · Schrift ${r.font}`); fehler++;
+  if (r.breit || r.zuHoch || r.reelsZuTief || r.stoererUeber || r.karteKollision || !r.font) {
+    console.error(`✗ ${name}: zu breit ${r.breit} · Karte zu hoch ${r.zuHoch} (Oberkante ${r.panelTop}) · Headline im Reels-Overlay ${r.reelsZuTief} (y ${r.h1unten}) · Störer über Text ${r.stoererUeber} · Karten-Kollision ${r.karteKollision} · Schrift ${r.font}`);
+    fehler++;
   }
   await page.screenshot({ path: join(META, name) });
-  console.log(`✓ meta/${name}  Headline ${headPx}px · Foto ${r.foto}px`);
+  console.log(`✓ meta/${name}  Headline ${headPx}px · Foto sichtbar bis y ${r.panelTop}`);
   if (CHECK && fk === '9x16') {
     await page.evaluate(() => {
       const z = css => { const d = document.createElement('div'); d.style.cssText = 'position:absolute;left:0;right:0;z-index:99;background:rgba(255,0,0,.28);' + css; document.body.appendChild(d); };
       z('top:0;height:250px'); z('bottom:0;height:330px');
+      const l = document.createElement('div'); l.style.cssText = 'position:absolute;left:0;right:0;top:1250px;border-top:3px dashed red;z-index:99'; document.body.appendChild(l);
     });
     await page.screenshot({ path: join(CHECK_DIR, name) });
   }
