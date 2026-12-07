@@ -15,6 +15,7 @@ Bewerbungsformular · FAQ · Footer · Sticky-CTA mobil.
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt)
 - `bilder/` – Original-Logo und Fotos von halter-gmbh.com
 - `werbemittel/` – Meta-Creatives, Facebook-Profil- und Titelbild, Werbetexte
+  (Absender Fachkräfte Kompass, Generator in `werbemittel/fachkraefte-kompass/`)
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
 
 ## Live (GitHub Pages)
@@ -129,72 +130,85 @@ Alles von halter-gmbh.com, Originaldateinamen beibehalten.
 |---|---|
 | `halter-energie-gebaeudetechnik.png` | Logo in Topbar, Hero, Footer |
 | `halter-logo-quadrat.png` | Favicon, Structured Data |
-| `Heizungswartung_slider.jpg` | Hero der Karriereseite |
-| übrige Fotos | derzeit ungenutzt |
+| `Heizungswartung_slider.jpg` | Hero der Karriereseite, Creative 01, Facebook-Titelbild |
+| `Halter_GmbH_WP1.jpg` | Creative 02 |
+| `Thermische_Solaranlage_Halter_GmbH.jpg` | Creative 03 |
+| `Badgestaltung_Neubau_EFH_Heilbronn_01.jpg` | Creative 04 |
+| `Verlegung_von_Lueftungsleitungen.jpg` | Creative 05 |
+| `Halter_GmbH_WP3.jpg` | Creative 06 |
 
-Die Creatives und das Facebook-Titelbild kommen bewusst **ohne Fotos** aus –
-die Website-Fotos (Heizungsräume, Stockmotive) wirken in Anzeigen schwach.
-Mit eigenen Team-/Baustellenfotos von Halter lassen sich die Motive später
-ergänzen.
+Für die Creatives nur helle, scharfe Fotos **ohne Firmenaufdruck** (keine
+Halter-Aufkleber, keine Fahrzeuge, kein Firmengebäude). Bewusst **nicht**
+verwendet: `Heizungssanierung_nachher.jpg` (Halter-Aufkleber),
+`Heizungsservice_slider.jpg` (Herstellerjacke), Gebäude- und historische
+Fotos, `Buderus_22kW_…` (flau), Porträtfotos einzelner Mitarbeiter.
 
-Bewusst **nicht** übernommen: Porträtfotos einzelner Mitarbeiter.
+## Werbemittel (Meta Ads + Facebook-Seite) · Absender Fachkräfte Kompass
 
-## Werbemittel (Meta Ads + Facebook-Seite)
+Die Anzeigen laufen **im Namen von Fachkräfte Kompass**
+(der-fachkraefte-kompass.com) – kein Halter-Logo, kein Firmenname, weder im
+Bild noch im Text. Der Arbeitgeber heißt nur „Familienbetrieb in Neckarsulm".
+Die Fotos stammen von Halter (siehe oben).
 
-Alles in `werbemittel/`, ausschließlich aus dem Material in `bilder/`, im
-selben CI wie die Karriereseite: Verlauf `#18212e → #1c2f55 → #154194`,
-Akzent `#8fbdf0`, Open Sans, Logo auf weißer Plakette, hellblauer Schwung als
-wiederkehrendes Element.
+Alles wird aus einem Skript gerendert:
+
+```bash
+node werbemittel/fachkraefte-kompass/build.mjs           # alle PNGs
+node werbemittel/fachkraefte-kompass/build.mjs --check   # + Safe-Zone-Vorschau in .check/
+```
+
+Design 1:1 wie die übrigen Fachkräfte-Kompass-Creatives: Nachtblau
+`#0F1B2D` / Blau `#2B59C3`, Hellblau `#7FA2F0`, Grün `#5BD69A`, Plus Jakarta
+Sans (`fachkraefte-kompass/fonts/`, SIL OFL), Original-Wortmarke
+(`fachkraefte-kompass/logo-fachkraefte-kompass.svg`, unverändert, einfarbig
+weiß), Bahn-Kreise, Foto mit versetzter Kontur, Karte „Neuer Treffer".
 
 ### Creatives – 6 Motive × 2 Formate
 
-Rein grafisch, ohne Fotos. Aufbau auf jedem Motiv:
+Aufbau auf jedem Motiv:
 
-- **weißer Kopf**: Logo, „Wir suchen in Neckarsulm", Stellentitel groß
-  („Anlagen-/mechaniker/SHK (m/w/d)")
-- **Störer „4 TAGE-WOCHE"**: großer blauer Kreis rechts oben, auf jedem Motiv
-- **blauer Körper** mit dem hellblauen Schwung: eine Botschaft pro Motiv,
-  Kernaussage hellblau markiert, CTA „Jetzt bewerben" + „In 60 Sek. · ohne
-  Lebenslauf"
+- **Foto** groß, hell (nur leicht aufgehellt, keine Abdunklung)
+- **Karte „Neuer Treffer · Anlagenmechaniker SHK · Neckarsulm"** oben rechts
+- **grüner Störer „4-Tage-Woche · 3 Tage frei"** auf jedem Foto
+- **weiße Info-Karte** mit einem weiteren Benefit pro Motiv
+- **Stelle groß**: „Anlagenmechaniker SHK (m/w/d)", darunter die Botschaft als
+  Headline, Unterzeile, Haken-Fakten, CTA „In 60 Sek. bewerben" + „Ohne Lebenslauf"
 
 | Motiv | Botschaft | 4:5 (Feed, 1080 × 1350) | 9:16 (Stories/Reels, 1080 × 1920) |
 |---|---|---|---|
-| 01 | 3 Tage frei. Jede Woche. | `meta/01-4-tage-woche_4x5_1080x1350.png` | `meta/01-4-tage-woche_9x16_1080x1920.png` |
-| 02 | Dein Geld kommt. Immer. | `meta/02-geld-kommt-immer_4x5_1080x1350.png` | `meta/02-geld-kommt-immer_9x16_1080x1920.png` |
-| 03 | Einmal Halter. Bis zur Rente. | `meta/03-bis-zur-rente_4x5_1080x1350.png` | `meta/03-bis-zur-rente_9x16_1080x1920.png` |
+| 01 | 4 Tage arbeiten. 3 Tage frei. | `meta/01-4-tage-woche_4x5_1080x1350.png` | `meta/01-4-tage-woche_9x16_1080x1920.png` |
+| 02 | Dein Lohn kommt. Immer. | `meta/02-geld-kommt-immer_4x5_1080x1350.png` | `meta/02-geld-kommt-immer_9x16_1080x1920.png` |
+| 03 | Ein Job, in dem du bis zur Rente bleibst. | `meta/03-bis-zur-rente_4x5_1080x1350.png` | `meta/03-bis-zur-rente_9x16_1080x1920.png` |
 | 04 | Arbeitszeiten, wie du willst. | `meta/04-arbeitszeiten-wie-du-willst_4x5_1080x1350.png` | `meta/04-arbeitszeiten-wie-du-willst_9x16_1080x1920.png` |
-| 05 | Fair verteilt. Familiär geführt. | `meta/05-fair-und-familiaer_4x5_1080x1350.png` | `meta/05-fair-und-familiaer_9x16_1080x1920.png` |
+| 05 | Fair verteilt. Familiär. | `meta/05-fair-und-familiaer_4x5_1080x1350.png` | `meta/05-fair-und-familiaer_9x16_1080x1920.png` |
 | 06 | Das bekommst du: (alle Benefits) | `meta/06-alle-benefits_4x5_1080x1350.png` | `meta/06-alle-benefits_9x16_1080x1920.png` |
 
 Die Aussagen zu flexiblen Arbeitszeiten, sicherem Lohn in jeder
 Auftragslage, Anstellung bis zur Rente, fairer Arbeitsteilung und
 familiärem Team stammen aus dem Feedback eines ehemaligen Mitarbeiters
-(Auftraggeber, Dez. 2026) und stehen auch auf der Karriereseite
-(Karten „Warum Halter"). Sie sind als Aussagen des Betriebs formuliert,
-nicht als Zitat.
+(Auftraggeber, Dez. 2026) und stehen auch auf der Karriereseite. Sie sind
+als Aussagen zur Stelle formuliert, nicht als Zitat.
 
-9:16: Stelle, Störer und Headline liegen zwischen y = 260 und ≈ 1250 px
-(oben 14 % frei für die Profilzeile); Unterzeile und CTA reichen bis
-≈ 1480 px (Motiv 06: 1540 px) und bleiben damit in der Stories-Sicherheitszone.
+9:16: oben 250 px und unten 330 px ohne Inhalt (Stories). Stelle, Headline
+und Störer enden über y = 1250 px (Reels-Overlay); darunter nur Fakten und
+CTA. Der Build prüft das und meldet Verstöße.
 
-### Facebook-Seite
+### Facebook-Seite (Fachkräfte Kompass)
 
 | Datei | Format | Hinweise |
 |---|---|---|
-| `facebook/profilbild_1080x1080.png` | 1080 × 1080 | Original-Logo mittig auf weißer Kreisfläche (Ø 880 px), Ecken nur Verlauf → rund beschnitten nichts abgeschnitten |
-| `facebook/titelbild_1640x856.png` | 1640 × 856 | Im Stil der Creatives: weißer Bereich mit Logo + Stelle, blauer Bereich mit Störer „4 TAGE-WOCHE"; alles in der Sicherheitszone 1092 × 616 (x 274–1366, y 120–736); unten rechts frei |
-
-Logo: `bilder/halter-energie-gebaeudetechnik.png` unverändert – nicht
-nachgebaut, nicht eingefärbt, Seitenverhältnis fix. Das Original hat nur
-340 × 150 px; im Profilbild ist es proportional auf 740 px Breite skaliert
-(Facebook zeigt es später mit ca. 100–180 px an). Liegt eine Vektor- oder
-größere Datei vor, Profilbild damit neu ausspielen.
+| `facebook/profilbild_1080x1080.png` | 1080 × 1080 | Original-Wortmarke weiß auf Nachtblau, mittig, 860 px breit – liegt komplett im runden Beschnitt (vom Build geprüft) |
+| `facebook/titelbild_1640x856.png` | 1640 × 856 | Wortmarke + Claim „Dein nächster Job. In deiner Nähe.", Foto mit Treffer-Karte und Störer „4-Tage-Woche"; alles in der Sicherheitszone 1092 × 616 (x 274–1366, y 120–736), unten rechts frei (vom Build geprüft) |
 
 ### Werbetexte
 
 `werbemittel/werbetexte.txt` – 3 Varianten (Benefit voran · Berufsbild direkt
-angesprochen · Problem-Lösung „Wie sicher ist dein Job?"), jeweils Primärtext/Überschrift/Beschreibung,
-mit jedem Creative kombinierbar (keine Bildbezüge).
+mit ehrlichem Filter · Problem → Lösung), jeweils Primärtext/Überschrift/
+Beschreibung, aus Sicht von Fachkräfte Kompass, ohne Firmennamen, mit jedem
+Creative kombinierbar (keine Bildbezüge).
+
+Hinweis: Die Anzeigen verlinken auf die Karriereseite hier – die bleibt
+Halter-gebrandet.
 
 ## Noch zu prüfen
 
