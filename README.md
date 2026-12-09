@@ -14,7 +14,8 @@ Bewerbungsformular · FAQ · Footer · Sticky-CTA mobil.
 
 - `index.html` – die komplette Seite (self-contained, kein Build-Schritt)
 - `bilder/` – Original-Logo und Fotos von halter-gmbh.com
-- `werbemittel/` – Meta-Creatives, Facebook-Profil- und Titelbild, Werbetexte
+- `werbemittel/` – Meta-Creatives, Facebook-Profil- und Titelbild, Werbetexte,
+  Meta-Sofortformular
   (Absender Fachkräfte Kompass, Generator in `werbemittel/fachkraefte-kompass/`)
 - `.nojekyll` – GitHub Pages liefert die Dateien 1:1 aus
 
@@ -217,6 +218,16 @@ Creative kombinierbar (keine Bildbezüge).
 
 Hinweis: Die Anzeigen verlinken auf die Karriereseite hier – die bleibt
 Halter-gebrandet.
+
+### Meta-Sofortformular (Lead Ad)
+
+`werbemittel/meta-lead-formular.md` – alle Texte zum Reinkopieren (Absender
+Fachkräfte Kompass, ohne Firmennamen): Einstellungen, Intro, 4 K.-o.-Fragen
+nur mit Ja/Nein (Führerschein B, sehr gutes Deutsch, selbständig, sicheres
+Auftreten mit ordentlichem Erscheinungsbild – genau die Liste „Das setzen wir
+voraus"), Kontaktfelder, Datenschutz-Kurzhinweis, Danke-Seite. Meta sortiert
+nicht automatisch aus; die Leads landen in Meta, nicht im Kompass-Webhook der
+Karriereseite.
 
 ## Noch zu prüfen
 
