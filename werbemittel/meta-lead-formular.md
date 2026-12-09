@@ -39,46 +39,56 @@ Für einen Familienbetrieb in Neckarsulm suchen wir einen Anlagenmechaniker SHK 
 ✅ 6 Wochen Urlaub plus Urlaubs- und Weihnachtsgeld
 ✅ Firmenwagen und Firmenhandy
 
-4 kurze Fragen, nur Ja oder Nein – dauert keine Minute. Kein Lebenslauf nötig.
+5 kurze Fragen, nur Ja oder Nein – dauert keine Minute. Kein Lebenslauf nötig.
 ```
 
 ## Fragen
 
 Beschreibung über den Fragen:
 ```
-Hier fragen wir nur, was für die Stelle unbedingt nötig ist. Einfach Ja oder Nein antippen.
+Das sind die Pflichtanforderungen für die Stelle. Einfach Ja oder Nein antippen.
 ```
 
 ### Benutzerdefinierte Fragen, Typ „Multiple Choice“, Antworten `Ja` / `Nein`
 
-Hier stehen nur K.-o.-Kriterien. Grundlage ist die Liste „Das setzen wir voraus“ aus der
-Stellenanzeige (Karriereseite, Abschnitt *Stelle*). Das härteste Kriterium kommt zuerst.
+Hier stehen genau die **Pflichtanforderungen (K.-o.-Kriterien) der Halter GmbH** aus dem
+Briefing. Jede Anforderung bekommt eine eigene Frage, in derselben Reihenfolge und mit
+demselben Wortlaut. Dazu kommt nichts.
 
-| # | Frage | deckt ab |
-|---|-------|----------|
-| 1 | Führerschein | Führerschein der Klasse B (mit dem Firmenwagen zum Kunden) |
-| 2 | Deutsch | Sehr gute Deutschkenntnisse |
-| 3 | Arbeitsweise | Selbständige Arbeitsweise |
-| 4 | Beim Kunden | Sicheres Auftreten **und** ordentliches Erscheinungsbild |
+| # | Pflichtanforderung Halter GmbH | Frage |
+|---|-------------------------------|-------|
+| 1 | Führerschein | Hast du einen Führerschein der Klasse B? |
+| 2 | Selbständiges Arbeiten | Kannst du selbständig arbeiten? |
+| 3 | Sehr gute Deutschkenntnisse | Hast du sehr gute Deutschkenntnisse? |
+| 4 | Sicheres Auftreten | Trittst du beim Kunden sicher auf? |
+| 5 | Ordentliche Erscheinung | Achtest du beim Kunden auf eine ordentliche Erscheinung? |
+
+Zu Frage 1: Im Briefing steht nur „Führerschein“. Klasse B ist der Pkw-Führerschein, den man für
+das Firmenfahrzeug braucht. So steht es auch in der Stellenanzeige auf der Karriereseite.
 
 **Frage 1 – Führerschein**
 ```
 Hast du einen Führerschein der Klasse B?
 ```
 
-**Frage 2 – Deutsch**
+**Frage 2 – Selbständiges Arbeiten**
 ```
-Sprichst du sehr gut Deutsch – sicher genug für Kundengespräche?
-```
-
-**Frage 3 – Arbeitsweise**
-```
-Arbeitest du selbständig und erledigst Aufträge eigenverantwortlich?
+Kannst du selbständig arbeiten?
 ```
 
-**Frage 4 – Beim Kunden**
+**Frage 3 – Sehr gute Deutschkenntnisse**
 ```
-Trittst du beim Kunden sicher auf – mit ordentlichem Erscheinungsbild?
+Hast du sehr gute Deutschkenntnisse?
+```
+
+**Frage 4 – Sicheres Auftreten**
+```
+Trittst du beim Kunden sicher auf?
+```
+
+**Frage 5 – Ordentliche Erscheinung**
+```
+Achtest du beim Kunden auf eine ordentliche Erscheinung?
 ```
 
 Antwortoptionen bei jeder Frage:
@@ -90,13 +100,10 @@ Nein
 ```
 
 **Nicht gefragt:**
-- **Kälteschein, Elektroinstallation, Anhänger-Führerschein:** Die Anzeige nennt sie nur
-  „ein Plus, aber kein Muss“. Sie sind deshalb keine K.-o.-Kriterien.
-- **Abgeschlossene Ausbildung als Anlagenmechaniker SHK:** Sie steht in der Anzeige nicht unter
-  den Voraussetzungen. Falls der Betrieb sie doch zwingend verlangt, kommt sie als Frage 1 dazu:
-  ```
-  Hast du eine abgeschlossene Ausbildung als Anlagenmechaniker SHK oder vergleichbar?
-  ```
+- **Optionale Kriterien der Halter GmbH (Kälteschein, Kenntnisse in Elektroinstallationen,
+  Führerschein für Anhänger):** Sie sind keine Pflicht und deshalb keine K.-o.-Fragen.
+- **Alles, was nicht auf Halters Pflichtliste steht**, zum Beispiel Ausbildung oder
+  Berufserfahrung.
 - **Lebenslauf und Dateien:** Es gibt keinen Upload.
 - **Alter, Herkunft, Gesundheit, Religion, Familienstand:** Diese Fragen sind nach dem AGG tabu.
 
