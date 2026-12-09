@@ -39,36 +39,31 @@ Für einen Familienbetrieb in Neckarsulm suchen wir einen Anlagenmechaniker SHK 
 ✅ 6 Wochen Urlaub plus Urlaubs- und Weihnachtsgeld
 ✅ Firmenwagen und Firmenhandy
 
-5 kurze Fragen, nur Ja oder Nein – dauert keine Minute. Kein Lebenslauf nötig.
+4 kurze Fragen, nur Ja oder Nein – dauert keine Minute. Kein Lebenslauf nötig.
 ```
 
 ## Fragen
 
 Beschreibung über den Fragen:
 ```
-Das sind die Pflichtanforderungen für die Stelle. Einfach Ja oder Nein antippen.
+Nur das, was für die Stelle wirklich zählt. Einfach Ja oder Nein antippen.
 ```
 
 ### Benutzerdefinierte Fragen, Typ „Multiple Choice“, Antworten `Ja` / `Nein`
 
-Hier stehen genau die **Pflichtanforderungen (K.-o.-Kriterien) der Halter GmbH** aus dem
-Briefing. Jede Anforderung bekommt eine eigene Frage, in derselben Reihenfolge und mit
-demselben Wortlaut. Dazu kommt nichts.
+Das sind 4 Fragen in der vereinbarten Auswahl: Qualifikation, zwei Pflichtanforderungen der
+Halter GmbH und eine Frage zum konkreten Können. Die schwerste Hürde kommt zuerst.
 
-| # | Pflichtanforderung Halter GmbH | Frage |
-|---|-------------------------------|-------|
-| 1 | Führerschein | Hast du einen Führerschein der Klasse B? |
-| 2 | Selbständiges Arbeiten | Kannst du selbständig arbeiten? |
-| 3 | Sehr gute Deutschkenntnisse | Hast du sehr gute Deutschkenntnisse? |
-| 4 | Sicheres Auftreten | Trittst du beim Kunden sicher auf? |
-| 5 | Ordentliche Erscheinung | Achtest du beim Kunden auf eine ordentliche Erscheinung? |
+| # | Thema | Grundlage |
+|---|-------|-----------|
+| 1 | Qualifikation | Halter sucht laut Website SHK-Fachkräfte und Quereinsteiger aus der Haustechnik |
+| 2 | Selbständiges Arbeiten | Pflichtanforderung Halter GmbH |
+| 3 | Deutschkenntnisse | Pflichtanforderung Halter GmbH |
+| 4 | Konkretes Können | Hauptaufgabe der Stelle: Verlegen von Sanitär- und Heizungsleitungen |
 
-Zu Frage 1: Im Briefing steht nur „Führerschein“. Klasse B ist der Pkw-Führerschein, den man für
-das Firmenfahrzeug braucht. So steht es auch in der Stellenanzeige auf der Karriereseite.
-
-**Frage 1 – Führerschein**
+**Frage 1 – Qualifikation**
 ```
-Hast du einen Führerschein der Klasse B?
+Hast du eine Ausbildung im SHK-Bereich oder Erfahrung in der Haustechnik?
 ```
 
 **Frage 2 – Selbständiges Arbeiten**
@@ -76,19 +71,14 @@ Hast du einen Führerschein der Klasse B?
 Kannst du selbständig arbeiten?
 ```
 
-**Frage 3 – Sehr gute Deutschkenntnisse**
+**Frage 3 – Deutschkenntnisse**
 ```
 Hast du sehr gute Deutschkenntnisse?
 ```
 
-**Frage 4 – Sicheres Auftreten**
+**Frage 4 – Konkretes Können**
 ```
-Trittst du beim Kunden sicher auf?
-```
-
-**Frage 5 – Ordentliche Erscheinung**
-```
-Achtest du beim Kunden auf eine ordentliche Erscheinung?
+Hast du schon selbst Heizungs- oder Sanitärleitungen verlegt?
 ```
 
 Antwortoptionen bei jeder Frage:
@@ -99,11 +89,12 @@ Ja
 Nein
 ```
 
-**Nicht gefragt:**
-- **Optionale Kriterien der Halter GmbH (Kälteschein, Kenntnisse in Elektroinstallationen,
-  Führerschein für Anhänger):** Sie sind keine Pflicht und deshalb keine K.-o.-Fragen.
-- **Alles, was nicht auf Halters Pflichtliste steht**, zum Beispiel Ausbildung oder
-  Berufserfahrung.
+**Nicht im Formular:**
+- **Führerschein, sicheres Auftreten, ordentliche Erscheinung:** Das sind ebenfalls
+  Pflichtanforderungen der Halter GmbH. Sie sind bewusst nicht im Formular, damit es bei
+  4 Fragen bleibt, und werden im ersten Telefonat geklärt.
+- **Optionale Kriterien (Kälteschein, Kenntnisse in Elektroinstallationen, Führerschein für
+  Anhänger):** Sie sind keine Pflicht und deshalb keine K.-o.-Fragen.
 - **Lebenslauf und Dateien:** Es gibt keinen Upload.
 - **Alter, Herkunft, Gesundheit, Religion, Familienstand:** Diese Fragen sind nach dem AGG tabu.
 
@@ -184,11 +175,11 @@ Halter-Branding und würde den Betrieb schon vor dem ersten Gespräch nennen.
 
 - **Meta sortiert nicht automatisch aus.** Sofortformulare kennen keine K.-o.-Logik. Wer
   „Nein“ antwortet, kommt trotzdem als Lead an. Die Fragen wirken nur über Selbstauswahl. Beim
-  Sichten zuerst nach den 5 Antworten filtern.
+  Sichten zuerst nach den 4 Antworten filtern.
 - **Die Leads landen in Meta, nicht auf der Karriereseite.** Der Kompass-Webhook der
   Karriereseite bekommt sie nicht. Abrufen kannst du sie in der Meta Business Suite unter
   *Leads Center* oder im Werbeanzeigenmanager unter *Formulare-Bibliothek*. Alternativ das
-  Formular im CRM bzw. in LeadTable als Quelle „Facebook-LeadAds“ verbinden und die 5 Fragen
+  Formular im CRM bzw. in LeadTable als Quelle „Facebook-LeadAds“ verbinden und die 4 Fragen
   im Mapping zuordnen.
 - **Die Datenschutzerklärung ist noch unvollständig** (Stand 09.12.2026). Auf
   der-fachkraefte-kompass.com/datenschutz.html stehen noch die Platzhalter
