@@ -222,10 +222,10 @@ Halter-gebrandet.
 ### Meta-Sofortformular (Lead Ad)
 
 `werbemittel/meta-lead-formular.md` – alle Texte zum Reinkopieren (Absender
-Fachkräfte Kompass, ohne Firmennamen): Einstellungen, Intro, 4 K.-o.-Fragen
-nur mit Ja/Nein (Führerschein B, sehr gutes Deutsch, selbständig, sicheres
-Auftreten mit ordentlichem Erscheinungsbild – genau die Liste „Das setzen wir
-voraus"), Kontaktfelder, Datenschutz-Kurzhinweis, Danke-Seite. Meta sortiert
+Fachkräfte Kompass, ohne Firmennamen): Einstellungen, Intro, 5 K.-o.-Fragen
+nur mit Ja/Nein – je eine pro Pflichtanforderung der Halter GmbH (Führerschein,
+selbständiges Arbeiten, sehr gute Deutschkenntnisse, sicheres Auftreten,
+ordentliche Erscheinung), Kontaktfelder, Datenschutz-Kurzhinweis, Danke-Seite. Meta sortiert
 nicht automatisch aus; die Leads landen in Meta, nicht im Kompass-Webhook der
 Karriereseite.
 

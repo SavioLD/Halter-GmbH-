@@ -184,11 +184,11 @@ Halter-Branding und würde den Betrieb schon vor dem ersten Gespräch nennen.
 
 - **Meta sortiert nicht automatisch aus.** Sofortformulare kennen keine K.-o.-Logik. Wer
   „Nein“ antwortet, kommt trotzdem als Lead an. Die Fragen wirken nur über Selbstauswahl. Beim
-  Sichten zuerst nach den 4 Antworten filtern.
+  Sichten zuerst nach den 5 Antworten filtern.
 - **Die Leads landen in Meta, nicht auf der Karriereseite.** Der Kompass-Webhook der
   Karriereseite bekommt sie nicht. Abrufen kannst du sie in der Meta Business Suite unter
   *Leads Center* oder im Werbeanzeigenmanager unter *Formulare-Bibliothek*. Alternativ das
-  Formular im CRM bzw. in LeadTable als Quelle „Facebook-LeadAds“ verbinden und die 4 Fragen
+  Formular im CRM bzw. in LeadTable als Quelle „Facebook-LeadAds“ verbinden und die 5 Fragen
   im Mapping zuordnen.
 - **Die Datenschutzerklärung ist noch unvollständig** (Stand 09.12.2026). Auf
   der-fachkraefte-kompass.com/datenschutz.html stehen noch die Platzhalter
